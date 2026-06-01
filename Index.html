@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Řemeslník Pro - Profi testovací skupina</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:0 auto;padding:20px;background:#111;color:#fff}
+.card{background:#1d1d1d;padding:30px;border-radius:10px}
+h1{color:#f5601e}
+.counter{background:#2a1b12;border:1px solid #f5601e;padding:20px;text-align:center;border-radius:8px;margin:20px 0}
+.counter-number{font-size:64px;font-weight:bold;color:#f5601e}
+.counter-text{font-size:18px}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #444;background:#222;color:#fff}
+button{background:#f5601e;color:#fff;border:none;padding:14px 24px;border-radius:6px;font-size:16px;cursor:pointer}
+.contact{margin-top:20px;padding:15px;background:#222;border-radius:6px}
+.note{font-size:13px;color:#bbb;margin-top:10px}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>PROFI TESTOVACÍ SKUPINA</h1>
+
+<div class="counter">
+<div class="counter-number">10</div>
+<div class="counter-text">volných míst z 10</div>
+</div>
+
+<p>Vybíráme pouze 10 řemeslníků a firem, kteří získají licenci Řemeslník Pro zdarma a pomohou nám doladit aplikaci podle skutečné praxe.</p>
+
+<h2>Registrační formulář</h2>
+
+<form action="https://formsubmit.co/remeslnikpetas@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="Nová registrace - Profi testovací skupina">
+<input type="hidden" name="_captcha" value="false">
+
+<label>Jméno a příjmení</label>
+<input type="text" name="Jmeno" required>
+
+<label>Název firmy</label>
+<input type="text" name="Firma">
+
+<label>Telefon</label>
+<input type="tel" name="Telefon" required>
+
+<label>E-mail</label>
+<input type="email" name="Email" required>
+
+<label>Obor</label>
+<select name="Obor">
+<option>Zedník</option>
+<option>Tesař</option>
+<option>Klempíř</option>
+<option>Pokrývač</option>
+<option>Elektrikář</option>
+<option>Voda/Topení</option>
+<option>SDK</option>
+<option>Jiné</option>
+</select>
+
+<label>Kolik lidí ve firmě?</label>
+<select name="Velikost_firmy">
+<option>OSVČ</option>
+<option>2-5 zaměstnanců</option>
+<option>6-10 zaměstnanců</option>
+<option>11+ zaměstnanců</option>
+</select>
+
+<label>Co vám dnes zabírá nejvíce času?</label>
+<textarea name="Poznamka" rows="5"></textarea>
+
+<button type="submit">Rezervovat místo v Profi testovací skupině</button>
+
+</form>
+
+<div class="contact">
+<strong>Kontakt:</strong><br>
+📞 778 406 555<br>
+✉️ remeslnikpetas@gmail.com
+</div>
+
+</div>
+
+</body>
+</html>
